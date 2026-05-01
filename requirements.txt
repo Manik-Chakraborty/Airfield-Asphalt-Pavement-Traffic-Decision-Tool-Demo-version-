@@ -1,5 +1,6 @@
 streamlit
 pandas
-numpy
-scikit-learn
+numpy<2
+scikit-learn==1.6.1
 joblib
+openpyxl
