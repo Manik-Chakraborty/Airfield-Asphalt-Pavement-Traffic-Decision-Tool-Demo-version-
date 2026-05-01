@@ -179,7 +179,7 @@ if run:
         # Sort by probability of safe
         scored = scored.sort_values("Prob(Safe)", ascending=False).reset_index(drop=True)
 
-        st.subheader("Results")
+        st.subheader("")
 
 
         def highlight_condition(row):
