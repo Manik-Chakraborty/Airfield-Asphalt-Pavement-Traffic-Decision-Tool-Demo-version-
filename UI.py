@@ -217,7 +217,7 @@ st.markdown(
     """
     <div style="text-align:center; color:gray; font-size:13px;">
         Developed by 
-        <b><br> Manik Chakraborty (PhD student), Dr. Eshan V Dave, Dr. Jo E Sias, Dr. Majid Ghayoomi </b><br>
+        <b><br> Manik Chakraborty, Dr. Eshan V Dave, Dr. Jo E Sias, Dr. Majid Ghayoomi </b><br>
          Civil & Environmental Engineering, University of New Hampshire,  Durham, NH 03824, USA <br>
          <b> Dr. Navneet Garg <br>
          Federal Aviation Administration, Washington, DC 20591, USA
